@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Filled circle -->
+    <path
+        android:fillColor="@color/secondary_color"
+        android:pathData="M12,2a10,10 0 1,1 0,20a10,10 0 1,1 0,-20z"/>
+
+    <!-- Check mark -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/white_color"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M7,12 L10,15 L17,8"/>
+</vector>

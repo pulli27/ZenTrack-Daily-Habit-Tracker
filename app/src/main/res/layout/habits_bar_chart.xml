@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="140dp"
+    android:orientation="horizontal"
+    android:gravity="bottom"
+    android:paddingVertical="10dp">
+
+    <!-- Monday -->
+    <LinearLayout
+        android:id="@+id/chartMon"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="2dp"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Monday, 80 percent">
+
+        <View
+            android:id="@+id/barMon"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/habit_chart_bar"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mon"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/tvMonValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="80%"
+            android:textColor="@color/secondary_color"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Tuesday -->
+    <LinearLayout
+        android:id="@+id/chartTue"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="2dp"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Tuesday, 60 percent">
+
+        <View
+            android:id="@+id/barTue"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/habit_chart_bar"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tue"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/tvTueValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="60%"
+            android:textColor="@color/secondary_color"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Wednesday -->
+    <LinearLayout
+        android:id="@+id/chartWed"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="2dp"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Wednesday, 90 percent">
+
+        <View
+            android:id="@+id/barWed"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/habit_chart_bar"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wed"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/tvWedValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="90%"
+            android:textColor="@color/secondary_color"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Thursday -->
+    <LinearLayout
+        android:id="@+id/chartThu"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="2dp"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Thursday, 70 percent">
+
+        <View
+            android:id="@+id/barThu"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/habit_chart_bar"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thu"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/tvThuValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="70%"
+            android:textColor="@color/secondary_color"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Friday -->
+    <LinearLayout
+        android:id="@+id/chartFri"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="2dp"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Friday, 85 percent">
+
+        <View
+            android:id="@+id/barFri"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/habit_chart_bar"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fri"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/tvFriValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="85%"
+            android:textColor="@color/secondary_color"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Saturday -->
+    <LinearLayout
+        android:id="@+id/chartSat"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="2dp"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Saturday, 65 percent">
+
+        <View
+            android:id="@+id/barSat"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/habit_chart_bar"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sat"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/tvSatValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="65%"
+            android:textColor="@color/secondary_color"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Sunday -->
+    <LinearLayout
+        android:id="@+id/chartSun"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="2dp"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Sunday, 75 percent">
+
+        <View
+            android:id="@+id/barSun"
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/habit_chart_bar"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sun"
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/tvSunValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="75%"
+            android:textColor="@color/secondary_color"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>

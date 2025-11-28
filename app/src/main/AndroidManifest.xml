@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logoss"
+        android:label="ZenTrack"
+        android:roundIcon="@drawable/logoss"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LabExam03">
+        <activity
+            android:name=".WeeklyInsightsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HydrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MoodJournalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HabitActivity"
+            android:exported="false" />
+        <!--
+         If you really have these files in res/xml/, you can keep them:
+             android:dataExtractionRules="@xml/data_extraction_rules"
+             android:fullBackupContent="@xml/backup_rules"
+             Otherwise, remove those two attributes.
+        -->
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

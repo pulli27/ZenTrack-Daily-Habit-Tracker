@@ -1,0 +1,17 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <!-- check icon in your brand color -->
+        <inset android:inset="3dp">
+            <vector
+                android:width="20dp" android:height="20dp"
+                android:viewportWidth="20" android:viewportHeight="20">
+                <path
+                    android:fillColor="@color/secondary_color"
+                    android:pathData="M9,16.2l-3.5,-3.5L4,14.2l5,5 11,-11 -1.5,-1.5z"/>
+            </vector>
+        </inset>
+    </item>
+    <item>
+        <inset android:inset="10dp" android:drawable="@drawable/habit_checkbox_ripple"/>
+    </item>
+</selector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZenTrack Brand Palette -->
+    <color name="primary_color">#D2E8F2</color>   <!-- 60% background -->
+    <color name="secondary_color">#1D4E89</color> <!-- 30% brand blue -->
+    <color name="accent_color">#1C2357</color>    <!-- 10% growth green -->
+
+    <!-- Neutrals -->
+    <color name="primary_text">#0A0A0A</color>   <!-- almost black -->
+    <color name="secondary_text">#555555</color> <!-- softer gray -->
+    <color name="white_color">#FFFFFF</color>
+
+    <color name="habit_completed_background">#1A4ECDC4</color>
+
+    <color name="trend_positive">#27AE60</color>
+    <color name="trend_negative">#E74C3C</color>
+    <color name="trend_neutral">#555555</color>
+</resources>
+

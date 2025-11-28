@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Outer ring -->
+    <path
+        android:strokeWidth="3"
+        android:strokeColor="@color/secondary_color"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M12,2
+                          A10,10 0 1,1 11.999,2" />
+    <!-- Cover a small arc to create the 'break' -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@android:color/transparent"
+        android:strokeWidth="4"
+        android:pathData="M17,5
+                          A10,10 0 0,1 20,8" />
+</vector>

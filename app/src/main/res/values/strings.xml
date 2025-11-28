@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_mood">Mood</string>
+    <string name="nav_hydration">Hydration</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+
+    <!-- Home -->
+    <string name="weekly_insights_desc">Your wellness trends and patterns\nView detailed analytics</string>
+
+    <!-- Mood -->
+    <string name="mood_journal_title">Mood Journal</string>
+    <string name="mood_journal_subtitle">Track your emotional wellness</string>
+    <string name="how_are_you_feeling">How are you feeling today?</string>
+
+    <string name="save_mood_entry">Save Mood Entry</string>
+
+    <string name="recent_entries">📝 Recent Entries</string>
+
+    <!-- Habits -->
+    <string name="daily_habits_title">Daily Habits</string>
+    <string name="daily_habits_subtitle">Build your wellness routine</string>
+
+    <string name="habits_completed_7_10">7 of 10 habits completed</string>
+    <string name="streak_5_days">🔥 5 day streak!</string>
+    <string name="add_new_habit">Add New Habit</string>
+
+    <string name="delete">Delete intake</string>
+
+    <string name="weekly_insights_title">Weekly Insights</string>
+    <string name="weekly_insights_subtitle">Your wellness trends and analytics</string>
+    <string name="prev_week">Previous week</string>
+    <string name="next_week">Next week</string>
+
+    <string name="edit">Edit</string>
+
+    <string name="toggle_habit_completion">Toggle habit completion</string>
+
+
+
+</resources>
